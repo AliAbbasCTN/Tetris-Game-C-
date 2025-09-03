@@ -1,0 +1,15 @@
+# depslib dependency file v1.0
+1737272282 source:c:\users\aliab\desktop\pf\prisoner & break game\pf project\main.cpp
+	<iostream>
+	<windows.h>
+	<ctime>
+	<conio.h>
+	<fstream>
+
+1738250461 source:c:\users\aliab\desktop\pf\tetris game\main.cpp
+	<iostream>
+	<windows.h>
+	<ctime>
+	<conio.h>
+	<fstream>
+
